@@ -6,3 +6,4 @@ Bu depoda Bilgisayar Mühendisliğine Giriş dersi kapsamında öğrendiğim kon
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 20.12.2026 | GitHub Branch (Dal) | [github/branch-nedir.md](github/branch-nedir.md) |
